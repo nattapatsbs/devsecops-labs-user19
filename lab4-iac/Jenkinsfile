@@ -25,7 +25,7 @@ pipeline {
     }
     stage('Plan')     
     { 
-        step
+        steps
         {
             dir('lab4-iac')
             {
@@ -40,7 +40,7 @@ pipeline {
     stage('Approve')  { steps { input message: "Apply this plan (${params.ACTION}) to Azure?" } }
     stage('Apply')    
     { 
-        step
+        steps
         {
             dir('lab4-iac')
             {
