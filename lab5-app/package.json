@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "start": "node index.js",
-    "test": "jest --coverage --forceExit"
+    "test": "jest --coverage"
   },
   "dependencies": {
     "express": "^4.22.3"
