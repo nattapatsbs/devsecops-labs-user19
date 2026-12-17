@@ -12,6 +12,7 @@ const escapeHtml = (s) => String(s ?? '')
   .replaceAll("'", '&#39;') 
   .replaceAll('/', '&#x2F;'); 
   
+  
 // v1: eval() removed, so user input is never executed as code 
 app.get('/safe-api', (req, res) => { 
   const safeOutput = escapeHtml(req.query.data); 
